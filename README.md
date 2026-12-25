@@ -21,6 +21,11 @@
   Built &amp; Maintained for Universal Desktop + Android (USB OTG) by <a href="https://github.com/azan36830"><strong>@azan36830</strong></a>
 </p>
 
+<p align="center">
+  🎥 <strong>How to Download &amp; Use (Windows, Linux, macOS &amp; Android USB OTG Video Guide):</strong>
+  <a href="https://drive.google.com/file/d/1hKS-w1l8RQSZWIBGhCAFEExKfuxFTty1/view?usp=drivesdk">Watch / Download Tutorial Video</a>
+</p>
+
 ---
 
 ## <a id="screenshots"></a>📸 Screenshots
