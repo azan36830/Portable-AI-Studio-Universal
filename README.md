@@ -5,26 +5,20 @@
   </picture>
 </p>
 
-<h1 align="center">Portable AI Studio</h1>
+<h1 align="center">Portable AI Studio Universal</h1>
 
 <p align="center">
-  <strong>A premium, zero-configuration local AI studio and offline GUI for Stable Diffusion (Image Generation), LLMs (Chat), Whisper (Speech-to-Text), and Kokoro (Text-to-Speech). Powered by hardware-accelerated GPU and NPU execution on Windows, Linux, and macOS.</strong>
+  <strong>A premium, zero-configuration local AI studio and offline GUI for LLMs (Chat), Stable Diffusion (Image Generation), Whisper (Speech-to-Text), Kokoro (Text-to-Speech), and Autonomous Agents. Works on Windows, Linux, macOS, and Android Phones (via Termux + USB OTG — any RAM tier!).</strong>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Offline-100%25-green?style=for-the-badge&logo=offline" alt="100% Offline" />
-  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-blue?style=for-the-badge" alt="Platforms" />
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android%20(USB%20OTG)-blue?style=for-the-badge" alt="Platforms" />
   <img src="https://img.shields.io/badge/License-MIT-orange?style=for-the-badge" alt="License" />
 </p>
 
 <p align="center">
-  🎥 <strong>Watch the Setup & Demo Video:</strong> <a href="https://youtu.be/yeFvP3SWMak">https://youtu.be/yeFvP3SWMak</a>
-</p>
-
-<p align="center">
-  <a href="https://youtu.be/yeFvP3SWMak">
-    <img src="https://img.youtube.com/vi/yeFvP3SWMak/maxresdefault.jpg" alt="Uncensored AI Studio Video Tutorial" width="800" style="border-radius: 8px;" />
-  </a>
+  Built &amp; Maintained for Universal Desktop + Android (USB OTG) by <a href="https://github.com/azan36830"><strong>@azan36830</strong></a>
 </p>
 
 ---
@@ -74,6 +68,7 @@
   * [Windows Setup](#windows-setup)
   * [Linux Setup](#linux-setup)
   * [macOS Setup](#macos-setup)
+  * [Android Setup (USB OTG — Any RAM)](#android-setup)
 * [Hardware Compatibility & Acceleration](#hardware-compatibility-acceleration)
 * [Troubleshooting & FAQ](#troubleshooting-faq)
 * [Building From Source](#building-from-source)
@@ -217,6 +212,26 @@ Ensure you have a modern web browser installed. Follow the quick guide below for
    > The prebuilt macOS backend is optimized for **Apple Silicon (M1 or newer)** and uses **Metal** GPU acceleration. *(macOS Intel hardware is completely unsupported)*.
 3. **Add Models:** Drop your weights into `app/models/` or download them via the **Model Manager** tab.
 4. **Generate:** Open `http://localhost:1420` in your browser.
+
+### <a id="android-setup"></a>📱 Android Setup (USB OTG — Any RAM Phone)
+
+Run the **entire Portable AI Studio** (plus the optional **Glimmer Agent Web UI** in `android-usb/agent/`) directly from an **exFAT USB drive** plugged into your Android phone via **USB OTG** — keeping your phone's internal storage free!
+
+* **4GB–6GB RAM phones:** 0.5B–3B Q4 GGUF LLMs, SD 1.5, Whisper tiny/base
+* **8GB–12GB RAM phones:** 7B–14B Q4 GGUF LLMs, SD 1.5 / SDXL, Whisper base/small
+* **16GB–24GB RAM phones:** Up to 30B Q4 GGUF LLMs (e.g., **Muse Glimmer 1.5 Uncensored**), SDXL, Whisper, Kokoro TTS
+
+1. Install **Termux** (from F-Droid) on your Android phone.
+2. Plug your USB drive in via OTG, open Termux, and run:
+   ```bash
+   termux-setup-storage
+   cd /storage/<YOUR-USB-ID>/Portable-Local-Studio
+   bash android.sh
+   ```
+3. Open **`http://localhost:1420`** in your phone's browser (Chrome).
+4. **Download Models to USB:** Run `bash usb-model-downloader.sh` or use the built-in **Models -> Add model -> Download from a link** tab inside the Web UI.
+
+See [ANDROID-USB-GUIDE.md](ANDROID-USB-GUIDE.md) for the full step-by-step guide.
 
 ---
 
