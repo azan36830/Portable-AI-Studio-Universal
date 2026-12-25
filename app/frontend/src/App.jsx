@@ -261,7 +261,8 @@ function App() {
   }, []);
   const [sidebarVisible, setSidebarVisible] = useState(() => {
     const saved = localStorage.getItem("sidebarVisible");
-    return saved !== "false";
+    if (saved !== null) return saved !== "false";
+    return typeof window !== "undefined" ? window.innerWidth > 768 : true;
   });
 
   useEffect(() => {

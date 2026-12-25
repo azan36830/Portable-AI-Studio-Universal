@@ -432,6 +432,18 @@ body {
   overflow: hidden;
 }
 
+@media (max-width: 768px) {
+  .sidebar:not(.collapsed) {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 260px;
+    z-index: 100;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+  }
+}
+
 
 
 

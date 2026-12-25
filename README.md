@@ -54,6 +54,12 @@
   </tr>
 </table>
 
+<p align="center">
+  <img src="docs/screenshots/mobile.png" alt="Android Mobile UI (USB OTG)" width="320" />
+  <br />
+  <sub><strong>Android Mobile UI:</strong> clean responsive interface on any phone via Termux + USB OTG</sub>
+</p>
+
 ---
 
 
